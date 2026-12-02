@@ -96,7 +96,7 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"notebooks/*.ipynb" = ["T201", "PLR2004"]
+"notebooks/marketplace.ipynb" = ["N802", "T201", "PLR2004"]
 
 [tool.ruff.format]
 docstring-code-format = true
