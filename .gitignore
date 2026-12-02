@@ -147,11 +147,8 @@ logs/*
 *.dump
 
 # Data directories
+data/*
 !data/.gitkeep
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 
 # Podman stuff:
 podman-compose.override.yml
