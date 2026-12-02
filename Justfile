@@ -33,9 +33,6 @@ hooks-run:
 
 ## --- Cleanup ---
 
-# Clean everything; cache, and logs
-clean-all: clean-cache clean-logs
-
 # Clean temporary Python, pytest, and build cache directories
 clean-cache:
     find . -type d -regex ".*\(__pycache__\|\.pytest_cache\|\.ruff_cache\|\.mypy_cache\|\.pyright_cache\)" -exec rm -rf {} +
@@ -43,8 +40,3 @@ clean-cache:
     rm -rf .coverage htmlcov/ site/ dist/ build/ *.egg-info
     rm -f coverage.xml
     @echo "success: Cleaned all the cache"
-
-# Clean the generated log files
-clean-logs:
-    rm -f logs/*.log
-    @echo "success: Cleaned log files in the logs directory."
